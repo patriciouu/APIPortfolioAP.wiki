@@ -1,3 +1,1 @@
-[Diagrama de clases Portfolio ArgProg]
-https://user-images.githubusercontent.com/94500453/169623631-82331eb2-bac7-4c91-a215-6d6c6193a2dc.svg
-
+![Diagrama de clases Portfolio ArgProg drawio](https://user-images.githubusercontent.com/94500453/169909866-3b39f7bb-aff1-484e-b218-4d45ce507322.png)
